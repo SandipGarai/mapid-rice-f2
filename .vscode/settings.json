@@ -1,0 +1,10 @@
+{
+    // Interactive window (# %% cells) starts in the repository root, so `import src` / `import config` always work
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
+    // "Run Python File" in the terminal also sees the repository root
+    "terminal.integrated.env.windows": { "PYTHONPATH": "${workspaceFolder}" },
+    "python.analysis.extraPaths": ["${workspaceFolder}"],
+    // Do not reorder imports on save: the scripts must add the repo to sys.path before importing src/config
+    "editor.codeActionsOnSave": { "source.organizeImports": "never" },
+    "[python]": { "editor.codeActionsOnSave": { "source.organizeImports": "never" } }
+}

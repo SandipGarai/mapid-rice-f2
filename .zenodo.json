@@ -1,0 +1,55 @@
+{
+  "title": "MAP-ID: marker-augmented probabilistic ideotype index — data and code for a Pup1 × qDTY rice F2 population",
+  "upload_type": "software",
+  "description": "<p>Data and Python code accompanying the article <em>MAP-ID: a marker-augmented probabilistic ideotype index for early-generation selection, demonstrated on a rice F<sub>2</sub> population pyramiding Pup1, qDTY2.2 and qDTY4.1</em> (submitted to Smart Agricultural Technology).</p><p><strong>Data</strong> (licence CC BY 4.0): 326 F<sub>2</sub> plants of Swarna (MTU 7029, <em>Pup1</em>) × IR64Drt1 (IET 22836, <em>qDTY2.2</em> + <em>qDTY4.1</em>) grown under direct-seeded rainfed upland conditions, <em>kharif</em> 2021, ICAR-IIAB Experimental Farm, Ranchi, India (23°27′23″ N, 85°34′30″ E, 650 m a.s.l.; Alfisol, pH 5.0–5.5); genotypes at K46-1 (<em>Pup1</em>), RM555 (<em>qDTY2.2</em>) and RM518 (<em>qDTY4.1</em>); 14 traits; replicated single plants of both parents; codebook.</p><p><strong>Code</strong> (licence MIT): reproducible pipeline (Python) for segregation tests, exact yield-component decomposition, additive–dominance QTL models, nested cross-validated machine learning with SHAP, the MGIDI index, heritability from parental plants, the MAP-ID index and its simulation study. <code>python run_all.py</code> regenerates every number, table and figure.</p>",
+  "creators": [
+    {
+      "name": "HariVijayaTeja, Bellary Nunna",
+      "affiliation": "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India; ICAR-Indian Agricultural Research Institute, New Delhi, India",
+      "orcid": "0009-0007-2033-2773"
+    },
+    {
+      "name": "Garai, Sandip",
+      "affiliation": "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India",
+      "orcid": "0000-0002-8721-3361"
+    },
+    {
+      "name": "Kumar, Sudhir",
+      "affiliation": "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India"
+    },
+    {
+      "name": "Pandey, Avinash",
+      "affiliation": "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India",
+      "orcid": "0000-0002-3889-181X"
+    },
+    {
+      "name": "Bainsala, Naresh Kumar",
+      "affiliation": "ICAR-Indian Agricultural Research Institute, New Delhi, India",
+      "orcid": "0000-0002-7585-8648"
+    },
+    {
+      "name": "Bhadana, Vijai Pal",
+      "affiliation": "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India"
+    }
+  ],
+  "keywords": [
+    "selection index",
+    "marker-assisted selection",
+    "ideotype",
+    "MGIDI",
+    "shrinkage",
+    "bootstrap",
+    "rice",
+    "Oryza sativa",
+    "Pup1",
+    "qDTY2.2",
+    "qDTY4.1",
+    "phosphorus starvation tolerance",
+    "drought",
+    "F2 population",
+    "machine learning"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}

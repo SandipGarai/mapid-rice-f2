@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use MAP-ID, the data or the code, please cite them as below."
+type: software
+title: "MAP-ID: marker-augmented probabilistic ideotype index; data and code for a Pup1 x qDTY rice F2 population"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+authors:
+  - family-names: "HariVijayaTeja"
+    given-names: "Bellary Nunna"
+    orcid: "https://orcid.org/0009-0007-2033-2773"
+    affiliation: "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India; ICAR-Indian Agricultural Research Institute, New Delhi, India"
+    email: "hvtgpb@gmail.com"
+  - family-names: "Garai"
+    given-names: "Sandip"
+    orcid: "https://orcid.org/0000-0002-8721-3361"
+    affiliation: "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India"
+    email: "sandipnicksandy@gmail.com"
+  - family-names: "Kumar"
+    given-names: "Sudhir"
+    affiliation: "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India"
+    email: "sudhiraaidu2006@gmail.com"
+  - family-names: "Pandey"
+    given-names: "Avinash"
+    orcid: "https://orcid.org/0000-0002-3889-181X"
+    affiliation: "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India"
+    email: "nashpgr@gmail.com"
+  - family-names: "Bainsala"
+    given-names: "Naresh Kumar"
+    orcid: "https://orcid.org/0000-0002-7585-8648"
+    affiliation: "ICAR-Indian Agricultural Research Institute, New Delhi, India"
+    email: "bainslahau@gmail.com"
+  - family-names: "Bhadana"
+    given-names: "Vijai Pal"
+    affiliation: "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India"
+    email: "bhadanavijai@gmail.com"
+keywords:
+  [
+    selection index,
+    marker-assisted selection,
+    ideotype,
+    MGIDI,
+    shrinkage,
+    rice,
+    Pup1,
+    qDTY,
+    F2,
+  ]
+repository-code: "https://github.com/sandipgarai/mapid-rice-f2"
+# After the first Zenodo release, add the concept DOI on the next line (remove the #):
+# doi: "10.5281/zenodo.XXXXXXX"

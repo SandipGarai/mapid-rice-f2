@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+# private notes; the manuscript folder stays local until the paper is published
+_backup/
+manuscript_sat/
+data/raw/parents_replicates.csv.bak

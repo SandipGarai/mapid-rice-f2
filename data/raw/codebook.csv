@@ -1,0 +1,19 @@
+column_in_data_csv,name_in_code,description,unit,type_or_levels
+Number,Number,F2 plant tag number (T0-T325),-,text
+PUp1,Pup1,"Pup1 status, dominant InDel marker K46-1 (chr 12): 1 = Pup1 allele present (PP or Pp), 0 = absent; plant T182 is entered as the letter ""o"" and treated as 0",-,0/1
+DTY2.2,qDTY2.2,"qDTY2.2 genotype, codominant SSR RM555 (chr 2): i = IR64Drt1 homozygote, h = heterozygote, s = Swarna homozygote",-,i/h/s
+DTY4.1,qDTY4.1,"qDTY4.1 genotype, codominant SSR RM518 (chr 4): i/h/s as above",-,i/h/s
+DFF,DFF,Days to 50% flowering,days,integer
+PH,PH,Plant height,cm,numeric
+FLG,FLL,Flag-leaf length,cm,numeric
+FLW,FLW,Flag-leaf width,cm,numeric
+TN,TN,Tiller number per plant,count,integer
+ETN,ETN,Effective (productive) tiller number per plant,count,integer
+PL,PL,"Panicle length, mean of 5 panicles",cm,numeric
+SL,SL,"Seed length, mean of 30 seeds",mm,numeric
+SB,SB,"Seed breadth, mean of 30 seeds",mm,numeric
+L/B,LB,Seed length:breadth ratio (= SL/SB),ratio,numeric
+GPP,GPP,"Grains per panicle, mean of 5 panicles",count,numeric
+TGN,TGN,Total grain number per plant (= ETN x GPP),count,numeric
+100GW,HGW,100-grain weight,g,numeric
+GYP,GYP,Grain yield per plant (= TGN x HGW / 100),g,numeric

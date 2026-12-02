@@ -1,0 +1,43 @@
+{
+  "best_feature_set": "Genotype+Phenotype",
+  "best_model": "SVR",
+  "best_R2": 0.7682315136985352,
+  "best_R2_sd": 0.04303965802882869,
+  "best_RMSE": 3.127738166948545,
+  "best_RMSE_sd": 0.3229628006441603,
+  "geno_best_model": "Gradient boosting",
+  "geno_best_R2": 0.6260059293601694,
+  "geno_best_RMSE": 3.9755014387423553,
+  "pheno_best_R2": 0.7102618355148873,
+  "geno_ridge_R2": 0.6102995212642248,
+  "shap_model": "Gradient boosting",
+  "shap_params": "{'learning_rate': 0.03, 'max_depth': 2}",
+  "shap_importance": {
+    "TN": 3.3402866381871688,
+    "PH": 1.2750366338608985,
+    "a41": 1.1275158386113384,
+    "a22": 0.8305170216434755,
+    "Pup1": 0.24771704024271632,
+    "PL": 0.20311981908498053,
+    "FLW": 0.14667170333869486,
+    "FLL": 0.10901656606438982,
+    "DFF": 0.04592269763590035,
+    "d41": 0.0020498083039833543,
+    "d22": 0.0
+  },
+  "shap_rank": [
+    "TN",
+    "PH",
+    "a41",
+    "a22",
+    "Pup1",
+    "PL",
+    "FLW",
+    "FLL",
+    "DFF",
+    "d41",
+    "d22"
+  ],
+  "n_folds": 25,
+  "oof_r_best": 0.8831143773264722
+}
