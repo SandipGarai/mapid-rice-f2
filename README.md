@@ -6,6 +6,7 @@ selection, demonstrated on a rice F2 population pyramiding Pup1, qDTY2.2 and qDT
 
 Authors: Bellary Nunna HariVijayaTeja, Sandip Garai, Sudhir Kumar, Avinash Pandey, Naresh Kumar Bainsala, Vijai Pal Bhadana.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739488.svg)](https://doi.org/10.5281/zenodo.24739488)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](data/LICENSE-data.txt)
 
@@ -28,7 +29,7 @@ The method is in `src/mapid.py` (about 100 lines, NumPy only).
 ## Quick start (Windows, Anaconda, CPU only)
 
 ```bat
-git clone https://github.com/sandipgarai/mapid-rice-f2.git
+git clone https://github.com/SandipGarai/mapid-rice-f2.git
 cd mapid-rice-f2
 conda create -n mapid python=3.11 -y
 conda activate mapid
@@ -94,8 +95,14 @@ Markers: K46-1 (_Pup1_, dominant), RM555 (_qDTY2.2_), RM518 (_qDTY4.1_). Fourtee
 
 ## Licence and citation
 
-Code MIT; data CC BY 4.0. Please cite the article and the archived release (`CITATION.cff`; DOI below after the first
-Zenodo release).
+Code MIT; data CC BY 4.0. Please cite the article and the archived data and code:
+
+HariVijayaTeja, B. N., Garai, S., Kumar, S., Pandey, A., Bainsala, N. K., & Bhadana, V. P. (2026). MAP-ID:
+marker-augmented probabilistic ideotype index — data and code for a Pup1 × qDTY rice F2 population (v1.0.0) [Software].
+Zenodo. https://doi.org/10.5281/zenodo.24739488
+
+The DOI above always resolves to the latest version; version 1.0.0 is https://doi.org/10.5281/zenodo.24739489.
+GitHub's "Cite this repository" button (from `CITATION.cff`) gives the same citation in APA and BibTeX.
 
 Contact: Sandip Garai (sandipnicksandy@gmail.com) and Vijai Pal Bhadana (bhadanavijai@gmail.com),
 ICAR–Indian Institute of Agricultural Biotechnology, Ranchi 834003, Jharkhand, India.

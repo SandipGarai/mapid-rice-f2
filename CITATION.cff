@@ -46,6 +46,12 @@ keywords:
     qDTY,
     F2,
   ]
-repository-code: "https://github.com/sandipgarai/mapid-rice-f2"
-# After the first Zenodo release, add the concept DOI on the next line (remove the #):
-# doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/SandipGarai/mapid-rice-f2"
+doi: "10.5281/zenodo.24739488"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24739488"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24739489"
+    description: "Version 1.0.0"
