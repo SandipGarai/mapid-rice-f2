@@ -4,7 +4,7 @@ Code and data for _"MAP-ID: a marker-augmented probabilistic ideotype index for 
 selection, demonstrated on a rice F2 population pyramiding Pup1, qDTY2.2 and qDTY4.1"_ (submitted to
 **Smart Agricultural Technology**). One command regenerates every number, table and figure of the article.
 
-Authors: Bellary Nunna HariVijayaTeja, Sandip Garai, Sudhir Kumar, Avinash Pandey, Naresh Kumar Bainsala, Vijai Pal Bhadana.
+Authors: Bellary Nunna HariVijayaTeja, Sandip Garai, Sudhir Kumar, Avinash Pandey, Naresh Kumar Bainsla, Vijai Pal Bhadana.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739488.svg)](https://doi.org/10.5281/zenodo.24739488)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
