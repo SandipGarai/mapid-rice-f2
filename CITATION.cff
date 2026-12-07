@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use MAP-ID, the data or the code, please cite them as below."
 type: software
 title: "MAP-ID: marker-augmented probabilistic ideotype index; data and code for a Pup1 x qDTY rice F2 population"
-version: "1.0.0"
-date-released: "2026-12-02"
+version: "1.0.1"
+date-released: "2026-12-07"
 license: MIT
 authors:
   - family-names: "HariVijayaTeja"
