@@ -9,7 +9,7 @@ venv/
 Thumbs.db
 desktop.ini
 ~$*
-# private notes; the manuscript folder stays local until the paper is published
+# local files not part of the repository
 _backup/
-manuscript_sat/
+manuscript*/
 data/raw/parents_replicates.csv.bak

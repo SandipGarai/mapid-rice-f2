@@ -1,8 +1,8 @@
 # MAP-ID: a marker-augmented probabilistic ideotype index for early-generation selection
 
-Code and data for _"MAP-ID: a marker-augmented probabilistic ideotype index for early-generation
-selection, demonstrated on a rice F2 population pyramiding Pup1, qDTY2.2 and qDTY4.1"_ (submitted to
-**Smart Agricultural Technology**). One command regenerates every number, table and figure of the article.
+Code and data for the study _"MAP-ID: a marker-augmented probabilistic ideotype index for early-generation
+selection, demonstrated on a rice F2 population pyramiding Pup1, qDTY2.2 and qDTY4.1"_. One command regenerates
+every number, table and figure of the study.
 
 Authors: Bellary Nunna HariVijayaTeja, Sandip Garai, Sudhir Kumar, Avinash Pandey, Naresh Kumar Bainsla, Vijai Pal Bhadana.
 
@@ -95,7 +95,7 @@ Markers: K46-1 (_Pup1_, dominant), RM555 (_qDTY2.2_), RM518 (_qDTY4.1_). Fourtee
 
 ## Licence and citation
 
-Code MIT; data CC BY 4.0. Please cite the article and the archived data and code:
+Code MIT; data CC BY 4.0. Please cite the archived data and code:
 
 HariVijayaTeja, B. N., Garai, S., Kumar, S., Pandey, A., Bainsla, N. K., & Bhadana, V. P. (2026). MAP-ID:
 marker-augmented probabilistic ideotype index — data and code for a Pup1 × qDTY rice F2 population (v1.0.0) [Software].
